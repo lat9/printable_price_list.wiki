@@ -18,7 +18,7 @@ _**Note**_: Your site's configuration settings from the previous version are not
 13. /YOUR_ADMIN/includes/languages/english/extra_definitions/printable_pricelist_menu_definitions.php
 
 ## Information Sidebox Changes
-Versions of `PPL` prior to v4.0.0 required that you provide a hand-edit to `/includes/modules/sideboxes/YOUR_TEMPLATE/information.php`. If your site has incorporated this change, it must be removed or multiple links will be displayed.  See the [Configuring the Plugin](../configuring-the-plugin) article in this wiki for details.
+Versions of `PPL` prior to v4.0.0 required that you provide a hand-edit to `/includes/modules/sideboxes/YOUR_TEMPLATE/information.php`. If your site has incorporated this change, it must be removed or multiple links will be displayed.  See the [Configuring the Plugin](configuring-the-plugin) article in this wiki for details.
 
 ## CSS Customizations
 _If you have made changes_, either to the `template_default` or `YOUR_TEMPLATE` version of the following CSS files, they too can be carried over on the upgrade. You will need to copy those changed files to a different location, though, as identified in the following table.
