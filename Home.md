@@ -1,1 +1,1 @@
-Welcome to the wiki for the Zen Cart _**Printable Price List**_ plugin.
+Welcome to the wiki for the Zen Cart _**Printable Price List**_ (aka `PPL`) plugin.
