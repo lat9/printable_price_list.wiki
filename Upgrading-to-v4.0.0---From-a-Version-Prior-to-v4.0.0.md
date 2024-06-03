@@ -8,10 +8,8 @@ _**Note**_: Your site's configuration settings from the previous version are not
 3. /includes/languages/dutch/extra_definitions/printable_pricelist_extra_definitions.php
 4. /includes/languages/english/pricelist.php
 5. /includes/languages/english/extra_definitions/printable_pricelist_extra_definitions.php
-6. /includes/modules/pages/pricelist/header_php.php
-7. /includes/templates/template_default/pricelist/html_header.php
-8. /includes/templates/template_default/pricelist/tpl_box_default.php
-9. /includes/templates/template_default/pricelist/tpl_main_page.php
+6. /includes/modules/pages/pricelist directory and its contained files.
+7. /includes/templates/template_default/pricelist directory and its contained files.
 10. /YOUR_ADMIN/includes/auto_loaders/config.printable_price_list_admin.php, if present.
 11. /YOUR_ADMIN/includes/functions/extra_functions/init_price_list_admin.php, if present.
 12. /YOUR_ADMIN/includes/init_includes/init_price_list_admin.php, if present.
