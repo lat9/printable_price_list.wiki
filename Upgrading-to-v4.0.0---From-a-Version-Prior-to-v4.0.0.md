@@ -3,7 +3,7 @@ v4.0.0 of _**Printable Price List**_ (aka `PPL`) is now a Zen Cart [encapsulated
 _**Note**_: Your site's configuration settings from the previous version are not affected when you upgrade to v4.0.0!
 
 ## Files to Remove
-1. /includes/extra_definitions/pricelist_filenames.php
+1. /includes/extra_datafiles/pricelist_filenames.php
 2. /includes/languages/dutch/pricelist.php
 3. /includes/languages/dutch/extra_definitions/printable_pricelist_extra_definitions.php
 4. /includes/languages/english/pricelist.php
